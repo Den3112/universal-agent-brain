@@ -1,8 +1,0 @@
-# ARCHITECTURAL DECISIONS LOG
-
-**Format**: `[Date] [Topic] -> [Decision] (Reason)`
-
-- **2026-01-15 Agent Architecture**: Decided to use `.agent` directory as the central brain.
-    - *Reason*: Portability across projects and separation of concerns from project code.
-- **2026-01-15 UI Philosophy**: Strict "Avant-Garde Minimalism".
-    - *Reason*: To differentiate from 99% of template-based agency sites.
