@@ -1,0 +1,37 @@
+# Built files
+node_modules/
+dist/
+build/
+out/
+bin/
+obj/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Local configuration and environment secrets
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.env.local
+config.json
+credentials.json
+*.pem
+*.key
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

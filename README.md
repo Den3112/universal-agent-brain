@@ -1,35 +1,22 @@
-# 🧠 Universal Agent Brain
+# universal-agent-brain
 
-**Turn your LLM into a Senior Software Engineer.**
+Universal Agent Brain is a cognitive engine providing structured memory, dynamic planning, and tool execution loops to turn basic LLM clients into autonomous agents.
 
-This repository contains a portable, AI-First Operating System designed for AI coding agents (Cursor, Windsurf, Cline, etc.). It provides a standardized brain structure that enforces best practices, systematic debugging, and high-quality output.
+---
 
-## 🚀 Quick Start
+## 🚀 Key Features
+- Hierarchical state machine control loops
+- Vector memory and key-value short-term memory
+- Automated tool schema generation
 
-1.  **Copy** the `.agent` folder from this repository to the root of your project.
-2.  **Start** a chat with your agent.
-3.  **Prompt**: "Read .agent/README.md and initialize."
+---
 
-## ✨ Features
+## 🛠️ Tech Stack & Setup
+- **Core Environment**: Setup instructions depend on the stack.
+- Make sure to create a `.env` file for local development configs (do not push keys to git).
 
-*   **Ultrathink Protocol**: A deep reasoning framework for complex architecture.
-*   **Avant-Garde UI**: Design standards for premium, non-generic interfaces.
-*   **Debug Loop**: A systematic process for error recovery.
-*   **Active Memory**: Logs for decisions and lessons learned.
-*   **Governance**: Strict pre-commit checklists.
+---
 
-## 📂 Structure
-
--   `rules/`: Core axioms (AI-First Principles).
--   `workflows/`: Standard Operating Procedures (Skills).
--   `memory/`: Project context and history.
--   `snippets/`: Verified code blocks.
--   `prompts/`: Bootstrap commands.
-
-## 🤝 Contributing
-
-We welcome contributions! Please refine the workflows or add new snippets to make this the ultimate standard for AI Engineering.
-
-## 📄 License
-
-MIT License. Free to use for everyone.
+## 🔒 License & Usage
+This repository is private and proprietary.
+All rights reserved. Use, modification, copying, or distribution is **strictly prohibited** without the explicit prior written consent of the owner (Denis Kushnirenko).
